@@ -1,0 +1,35 @@
+{
+  "name": "@yourusername/rapyd-react",
+  "version": "1.0.0",
+  "description": "Modern React hooks and components for the Rapyd Checkout Toolkit",
+  
+  "//": "These tell older bundlers where to find your compiled code",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  
+  "//": "This tells modern bundlers (Webpack 5, Vite) how to resolve your package",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
